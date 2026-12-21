@@ -1,0 +1,26 @@
+{
+  "domain": "mitra-xm.web.id",
+  "before_score": 5.0,
+  "after_score": 8.75,
+  "improvement_percent": 75.0,
+  "issues_fixed": 4,
+  "files_modified": 2,
+  "commits": 1,
+  "git_changes": "5 files changed, 349 insertions(+), 2 deletions(-)",
+  "audit_summary": {
+    "before": {
+      "avg_score": 5.0,
+      "files_audited": 2
+    },
+    "after": {
+      "avg_score": 8.75,
+      "files_audited": 2
+    }
+  },
+  "fixes_applied": {
+    "batch_1_title_truncation": 2,
+    "batch_1_canonical_added": 1,
+    "batch_2_og_tags": 2,
+    "batch_2_breadcrumb_schema": 1
+  }
+}
